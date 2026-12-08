@@ -8,7 +8,7 @@
 <a href="https://www.linkedin.com/in/rafaeltoccolini/">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" align="center" height="50" width="60">
 </a>
-<a href="mailto:rafatocco7@gmail.com">
+<a href="mailto:rafael@toccolini.com.br">
 <img src="https://cdn.simpleicons.org/gmail" align="center" height="50" width="60">
 </a>
 
